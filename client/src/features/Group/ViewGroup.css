@@ -1,0 +1,250 @@
+.group-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2em 1em;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.group-container h2 {
+  margin-bottom: 0.5em;
+}
+
+.group-container p {
+  color: #444;
+}
+
+.group-chat-header{
+  margin-bottom: 1em;
+}
+
+.group-chat-container {
+  width: 100%;
+  height: 500px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: fixed;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.group-management {
+  background: #f7f7f7;
+  border-radius: 6px;
+  padding: 1em;
+  margin-bottom: 1.5em;
+}
+
+.group-action-btn,
+.share-habit-btn {
+  background: #2a91ff;
+  color: #fff;
+  border: none;
+  padding: 0.6em 1.2em;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  margin-top: 1em;
+  transition: background 0.2s;
+  border-bottom: 5px solid #007bff;
+}
+
+.group-action-btn.active {
+  background: #2a91ffaa;
+  border-bottom: 0px solid #007bff;
+}
+
+.share-habit-btn {
+  margin-bottom: 1em;
+}
+
+.profile-modal {
+  width: 600px;
+  max-width: 90vw;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: #fff;
+  padding: 2em;
+  border-radius: 12px;
+  margin: auto;
+  outline: none;
+}
+
+.profile-modal-overlay {
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.profile-modal h3 {
+  margin-top: 0;
+}
+
+.post-item {
+  margin-bottom: 1em;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1em;
+}
+
+.profile-modal label {
+  display: block;
+  margin: 1em 0 0.3em 0;
+  font-weight: 500;
+}
+
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1em;
+  max-height: 50vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.suggested-avatar {
+  width: 64;
+  height: 64;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8;
+}
+
+.mini-task-bar-container {
+  display: flex;
+  gap: 1em;
+  margin: 1em 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1em;
+}
+
+.user-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1em;
+  background: #fafbfc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.terms-modal {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 2em;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+/* === Modal Overlay and Container === */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.35); /* semi-transparent dark */
+  z-index: 1000;
+}
+
+.member-modal {
+  max-width: 600px;
+  margin: 5% auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  padding: 2rem;
+  position: relative;
+  z-index: 1001;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+/* === Header === */
+.member-modal h2 {
+  margin-top: 0;
+  font-size: 1.5em;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5em;
+}
+
+/* === Member List === */
+.member-list {
+  list-style: none;
+  padding: 0;
+  margin: 1em 0;
+}
+
+.member-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6em 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.member-list li strong {
+  font-size: 1em;
+  color: #333;
+}
+
+/* === Button Styles === */
+.kick-btn,
+.blacklist-btn,
+.unblacklist-btn {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 0.4em 0.8em;
+  margin-left: 0.4em;
+  border-radius: 6px;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.kick-btn {
+  background-color: #f6c343;
+}
+
+.blacklist-btn {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.unblacklist-btn {
+  background-color: #27ae60;
+  color: #fff;
+}
+
+.kick-btn:hover {
+  background-color: #f1b600;
+}
+
+.blacklist-btn:hover {
+  background-color: #c0392b;
+}
+
+.unblacklist-btn:hover {
+  background-color: #1e874b;
+}
+
+/* === Close Button === */
+.modal button:last-child {
+  display: block;
+  margin: 2em auto 0;
+  background: #0074d9;
+  color: #fff;
+  padding: 0.6em 1.2em;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.modal button:last-child:hover {
+  background: #005fa3;
+}

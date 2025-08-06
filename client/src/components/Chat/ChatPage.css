@@ -1,0 +1,11 @@
+.chat-page-container {
+  display: flex;
+  height: 100%;
+  max-width: 900px;
+  max-height: 80vh;
+  width: 100%;
+  position: fixed;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}

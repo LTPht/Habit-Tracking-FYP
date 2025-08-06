@@ -1,0 +1,112 @@
+.group-chat-container {
+  width: 100%;
+  height: 500px; /* Fixed height container */
+  max-height: 500px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.group-chat-header {
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #eee;
+  background: #f7faff;
+  border-radius: 8px 8px 0 0;
+}
+
+.group-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  background: #f9f9f9;
+  min-height: 0; /* Prevent flex overflow */
+}
+
+.group-chat-message {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1em;
+  align-items: flex-start;
+  max-width: 100%;
+}
+
+.group-chat-message.own {
+  align-items: flex-end;
+}
+
+.group-chat-sender {
+  font-size: 0.85em;
+  color: #888;
+  margin-bottom: 0.1em;
+}
+
+.group-chat-text {
+  background: #e6f0ff;
+  padding: 0.5em 1em;
+  border-radius: 16px;
+  max-width: 70%;
+  word-break: break-word;
+  font-size: 1em;
+}
+
+.group-chat-message.own .group-chat-text {
+  background: #d1ffd6;
+}
+
+.group-chat-time {
+  font-size: 0.75em;
+  color: #bbb;
+  margin-top: 0.1em;
+}
+
+.group-chat-message.own .group-chat-time {
+  align-self: flex-end;
+}
+
+.group-chat-input-form {
+  display: flex;
+  border-top: 1px solid #eee;
+  padding: 0.7rem;
+  background: #fafbfc;
+  border-radius: 0 0 8px 8px;
+}
+
+.group-chat-input {
+  width: 100%;
+  font-size: 1em;
+  padding: 0.5em;
+  border-radius: 6px;
+  border: 1px solid #ccc;       
+  min-height: 30px;
+  max-height: 120px;
+  box-sizing: border-box;
+  line-height: 1.4;
+  resize: none;
+  overflow: hidden;
+  overflow-y: auto;
+}
+
+.group-chat-send-btn {
+  background: #0074d9;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5em 1.2em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.group-chat-send-btn:hover {
+  background: #005fa3;
+}
+
+.group-chat-empty {
+  color: #aaa;
+  text-align: center;
+  margin-top: 2em;
+}

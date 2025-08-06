@@ -1,0 +1,86 @@
+.chat-sidebar {
+  width: 300px;
+  background: #f7faff;
+  border-right: 1px solid #e0e0e0;
+  height: 100%;
+  padding: 0 0.5em;
+  overflow-y: auto;
+}
+
+.chat-room-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.chat-room-list-item {
+  padding: 0.7em 1em;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 0.2em;
+  transition: background 0.15s;
+  background: #e6f0ff6d;
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-width: 0; 
+}
+
+.chat-room-list-item:hover,
+.chat-room-list-item.active {
+  background: #e6f0ff;
+}
+
+.chat-room-list-item > div {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.chat-room-list-item b,
+.chat-room-list-item .chat-email {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+
+.chat-room-unread-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 10px;
+  height:  18px;
+  background: #e74c3c;
+  color: #fff;
+  font-size: 0.75em;
+  font-weight: bold;
+  border-radius: 50%;
+  position: absolute;
+  right: 8px;
+  top: 20%;
+  transform: translateY(-50%);
+  box-shadow: 0 0 2px #fff;
+  border: 2px solid #fff;
+  z-index: 1;
+  padding: 0 4px;
+}
+
+.chat-tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1em;
+}
+
+.chat-tabs button {
+  padding: 0.5em 1em;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.chat-tabs .active-tab {
+  background: #fff;
+  border-bottom: 2px solid #333;
+}
